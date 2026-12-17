@@ -1,0 +1,23 @@
+# Node & Vite
+node_modules/
+frontend/dist/
+frontend/.vite/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+env/
+.env
+
+# Database
+backend/trust_layer.db
+*.sqlite3
+
+# OS Files
+.DS_Store
+Thumbs.db
